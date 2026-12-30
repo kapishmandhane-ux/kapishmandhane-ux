@@ -50,7 +50,6 @@ I'm a computer science undergraduate who enjoys building things that solve real 
 
 | Project | What it's about |
 | :--- | :--- |
-| **DocuTrust AI** | Exploring document verification using OCR, NLP and a FastAPI backend. |
 | **Smart Parking System** | Wireless parking-slot availability monitoring using ESP32, sensors and a central receiver. |
 | **Insurance Claim Management** | Relational database design for managing policies, claims and related workflows. |
 | **Technology Readiness Assessment** | A hackathon concept for AI-assisted evaluation of technical documents and technology maturity. |
